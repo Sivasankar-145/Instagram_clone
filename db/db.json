@@ -1,0 +1,141 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "username": "nature_lover",
+      "profilePic": "https://i.pravatar.cc/101",
+      "location": "Yosemite National Park",
+      "image": "/public/assets/jack_img.jpg",
+      "caption": "Breathtaking view from the top 🌲⛰️ #nature #hiking",
+      "likes": 128,
+      "comments": [
+        { "username": "explorer_john", "text": "This is stunning!" },
+        { "username": "mountain_chick", "text": "I was there last summer 😍" }
+      ],
+      "timestamp": "2025-07-24T15:30:00Z"
+    },
+    {
+      "id": 2,
+      "username": "foodie_dreams",
+      "profilePic": "https://i.pravatar.cc/102",
+      "location": "New York City",
+      "image": "/public/assets/food.jpeg",
+      "caption": "Breakfast goals 🍳🥑☕",
+      "likes": 342,
+      "comments": [
+        { "username": "chef_luca", "text": "Perfect plating!" },
+        { "username": "healthy_eats", "text": "So aesthetic 😍" }
+      ],
+      "timestamp": "2025-07-24T10:15:00Z"
+    },
+    {
+      "id": 3,
+      "username": "travel_junkie",
+      "profilePic": "https://i.pravatar.cc/103",
+      "location": "Tokyo, Japan",
+      "image": "https://images.unsplash.com/photo-1549693578-d683be217e58",
+      "caption": "Cherry blossoms and city lights 🌸🌆 #tokyo",
+      "likes": 521,
+      "comments": [
+        { "username": "japanophile", "text": "I miss Tokyo 😭" },
+        { "username": "adventurer_lee", "text": "Epic view!" }
+      ],
+      "timestamp": "2025-07-23T18:45:00Z"
+    },
+    {
+      "id": 4,
+      "username": "daily_fit",
+      "profilePic": "https://i.pravatar.cc/104",
+      "location": "Los Angeles",
+      "image": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=800",
+      "caption": "Post-workout vibes 💪🏋️‍♀️ #fitness",
+      "likes": 214,
+      "comments": [
+        { "username": "gymrat101", "text": "Beast mode!" },
+        { "username": "yogawithsoul", "text": "Nice gains 💥" }
+      ],
+      "timestamp": "2025-07-24T07:50:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "daily_fit",
+    "profilePic": "https://i.pravatar.cc/104"
+  },
+  "suggestions": [
+    {
+      "id": 1,
+      "username": "nature_lover",
+      "profilePic": "https://i.pravatar.cc/101"
+    },
+    {
+      "id": 2,
+      "username": "foodie_dreams",
+      "profilePic": "https://i.pravatar.cc/102"
+    },
+    {
+      "id": 3,
+      "username": "travel_junkie",
+      "profilePic": "https://i.pravatar.cc/103"
+    },
+    {
+      "id": 4,
+      "username": "vel_jun",
+      "profilePic": "https://i.pravatar.cc/13"
+    }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "username": "Leo_dos",
+      "profilePic": "https://i.pravatar.cc/91",
+      "location": "Yosemite National Park",
+      "image": "instagram/public/assets/leodos.jpg"
+    },
+    {
+      "id": 2,
+      "username": "Jack_143",
+      "profilePic": "https://i.pravatar.cc/92",
+      "location": "New York City",
+      "image": "instagram/public/assets/jack_img.jpg"
+    },
+    {
+      "id": 3,
+      "username": "itz_mahi_offi",
+      "profilePic": "https://i.pravatar.cc/93",
+      "location": "Tokyo, Japan",
+      "image": "instagram/public/assets/story1.jpg"
+    },
+    {
+      "id": 4,
+      "username": "vikram123__agent",
+      "profilePic": "https://i.pravatar.cc/94",
+      "location": "Los Angeles",
+      "image": "instagram/public/assets/story2.jpg"
+    },
+     {
+      "id": 4,
+      "username": "Virat_love",
+      "profilePic": "https://i.pravatar.cc/95",
+      "location": "Los Angeles",
+      "image": "instagram/public/assets/story2.jpg"
+    },
+     {
+      "id": 4,
+      "username": "itz_devil",
+      "profilePic": "https://i.pravatar.cc/96",
+      "location": "Los Angeles",
+      "image": "instagram/public/assets/story2.jpg"
+    },
+     {
+      "id": 4,
+      "username": "happy_due",
+      "profilePic": "https://i.pravatar.cc/97",
+      "location": "Los Angeles",
+      "image": "instagram/public/assets/story2.jpg"
+    }
+  ]
+}
+
+
+
